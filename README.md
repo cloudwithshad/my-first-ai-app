@@ -28,6 +28,7 @@ The existing `week2`, `week3` and `week4` paths are retained to preserve course 
 ## Student starters versus instructor solutions
 
 - `week2/`, `week3/`, `week4/`, `capstone/`: intentionally unfinished student starters. They open without a key and tell you what to implement.
+- `solutions/`: one worked solution for each starter, at the same path (`week3/chatbot.py` -> `solutions/week3/chatbot.py`). Try the TODOs first, and use these when you are stuck. Read the code, then close it and write your own version.
 - `instructor/`: complete runnable reference apps and facilitator notes. Do your attempt before consulting a solution.
 - `coursekit/`: small, readable helpers for exact calculations, validated CSVs, AI calls and shared UI. Read these as the course progresses.
 - `tests/`: checks for calculations, invalid inputs and the AI boundary. Full instructor copies also check UI behaviour.

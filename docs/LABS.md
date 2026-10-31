@@ -2,6 +2,24 @@
 
 Use SETUP.md first. All commands run from the repository root, with the environment selected. Student files contain TODOs; completed references are under the same path inside `instructor/` in the instructor package.
 
+## Notebook support for each lab
+
+Each TODO names the notebook section that helps with it. The notebooks in `week1/notebooks/` teach the Python, not Streamlit or pandas; for those, use the matching meeting below.
+
+| Lab file | Deep Dive 1: `week1-deepdive-1-python-speaks.ipynb` | Deep Dive 2: `week1-deepdive-2-think-like-a-programmer.ipynb` | `week1-assignment.ipynb` |
+|---|---|---|---|
+| `week1/hello.py` | 1, 3 | - | Challenges 1-2 |
+| `week2/market_basics.py` | 2 | 3 | Challenge 6 |
+| `week2/assistant.py` | 4 | 5 | Challenge 7 |
+| `week2/app.py` | 3, 4, 7 | 3, 5, 6 | - |
+| `week3/chatbot.py` | - | 1, 5, 6 | Challenge 8 |
+| `week3/persona_bot.py` | 3 | 1, 3, 5 | - |
+| `week4/dashboard.py` | - | 3, 5 | - |
+| `week4/data_chat.py` | 4 | 5 | - |
+| `capstone/app.py` | 7 | 3, 6 | - |
+
+The notebooks show a `system` message, but `reply()` in `coursekit/ai.py` accepts only `user` and `assistant` messages. Pass the assistant's job as the `instructions` string instead.
+
 ## Meeting 1 - from notebooks to scripts
 
 Open `week2/market_basics.py`. Predict `calculate_total(8, 3)`, then implement it. A positive whole quantity is required. Print a result, run the file, and intentionally try zero and a string. Read the final traceback line, find the failing code and correct it.
